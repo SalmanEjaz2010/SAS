@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio | Designer & Video Editor</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #111827;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --accent: #38bdf8;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(180deg, #020617, #020617);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1100px;
+      margin: auto;
+      padding: 2rem 1.2rem;
+    }
+
+    header {
+      text-align: center;
+      padding: 3rem 1rem;
+    }
+
+    .photo {
+      width: 140px;
+      height: 140px;
+      margin: 0 auto 1.2rem;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #1e293b, #334155);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    header h1 {
+      font-size: 2.2rem;
+      margin-bottom: 0.4rem;
+    }
+
+    header p {
+      color: var(--muted);
+      max-width: 600px;
+      margin: auto;
+    }
+
+    section {
+      margin-top: 3rem;
+    }
+
+    section h2 {
+      font-size: 1.6rem;
+      margin-bottom: 1rem;
+      border-left: 4px solid var(--accent);
+      padding-left: 0.6rem;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 0.8rem;
+    }
+
+    .skill {
+      background: #020617;
+      border: 1px solid #1f2937;
+      padding: 0.6rem 0.8rem;
+      border-radius: 999px;
+      text-align: center;
+      font-size: 0.9rem;
+    }
+
+    .experience-item,
+    .project-item {
+      margin-bottom: 1rem;
+    }
+
+    .experience-item h3,
+    .project-item h3 {
+      font-size: 1.1rem;
+      margin-bottom: 0.2rem;
+    }
+
+    .meta {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 0.4rem;
+    }
+
+    .project-links a {
+      margin-right: 1rem;
+      font-size: 0.9rem;
+    }
+
+    .contact-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.8rem;
+      }
+      section h2 {
+        font-size: 1.4rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="photo">Photo</div>
+    <h1>Salman Ejaz</h1>
+    <p>Creative Designer & Video Editor specializing in modern visuals, engaging content, and clean digital experiences.</p>
+  </header>
+
+  <main class="container">
+
+    <section id="about">
+      <h2>About</h2>
+      <div class="card">
+        <p>
+          I am a freelance designer and video editor with a strong focus on visual storytelling,
+          branding, and content creation. I work with individuals and businesses to create
+          professional designs and videos that communicate clearly and leave a lasting impact.
+        </p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="card skills">
+        <div class="skill">Graphic Design</div>
+        <div class="skill">Video Editing</div>
+        <div class="skill">Adobe Photoshop</div>
+        <div class="skill">Adobe Illustrator</div>
+        <div class="skill">Premiere Pro</div>
+        <div class="skill">After Effects</div>
+        <div class="skill">Social Media Content</div>
+        <div class="skill">Brand Identity</div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <div class="card experience-item">
+        <h3>Freelance Designer & Video Editor</h3>
+        <div class="meta">2023 – Present</div>
+        <p>
+          Working with international and local clients on branding, promotional videos,
+          social media content, and creative projects. Delivered high-quality results
+          while meeting tight deadlines.
+        </p>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+
+      <div class="card project-item">
+        <h3>Brand Identity Design</h3>
+        <div class="meta">Logo, color system, social media assets</div>
+        <p>
+          Designed a clean and modern brand identity for a consultancy business,
+          focusing on professionalism and trust.
+        </p>
+        <div class="project-links">
+          <a href="#" target="_blank">View Project</a>
+        </div>
+      </div>
+
+      <div class="card project-item">
+        <h3>Promotional Video Edit</h3>
+        <div class="meta">Short-form marketing video</div>
+        <p>
+          Edited a fast-paced promotional video optimized for Instagram and Facebook,
+          increasing audience engagement.
+        </p>
+        <div class="project-links">
+          <a href="#" target="_blank">Watch Video</a>
+        </div>
+      </div>
+
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="card contact-list">
+        <div>
+          <strong>Email:</strong><br/>
+          <a href="mailto:your@email.com">your@email.com</a>
+        </div>
+        <div>
+          <strong>Portfolio:</strong><br/>
+          <a href="#" target="_blank">yourportfolio.com</a>
+        </div>
+        <div>
+          <strong>LinkedIn:</strong><br/>
+          <a href="#" target="_blank">linkedin.com/in/yourname</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    © 2026 Salman Ejaz · All Rights Reserved
+  </footer>
+
+</body>
+</html>
